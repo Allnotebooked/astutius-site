@@ -4,13 +4,132 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fala Aí — pratique inglês, italiano, francês ou esperanto conversando por voz</title>
-<meta name="description" content="Converse em inglês, italiano, francês ou esperanto por voz com a Lia, tutora para brasileiros, do básico ao profissional.">
-<link rel="canonical" href="https://lavable-guia-de-uso.lovable.app/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a2e'/%3E%3Cpath d='M32 12 50 52h-9l-9-22-9 22h-9z' fill='%23e8b04b'/%3E%3C/svg%3E">
-<script>location.replace('https://lavable-guia-de-uso.lovable.app/');</script>
-<noscript><meta http-equiv="refresh" content="0; url=https://lavable-guia-de-uso.lovable.app/"></noscript>
+<meta name="description" content="Converse em inglês, italiano, francês ou esperanto por voz com a Lia, tutora para brasileiros, do Básico 1 ao Profissional, com nivelamento por voz. Piloto gratuito para convidados.">
+<meta property="og:title" content="Fala Aí — pratique inglês, italiano, francês ou esperanto conversando por voz">
+<meta property="og:description" content="Converse em inglês, italiano, francês ou esperanto por voz com a Lia, tutora para brasileiros, do básico ao profissional.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.astutius.com.br/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2300585a'/%3E%3Cpath d='M8 11.5c0-2 1.6-3.5 3.5-3.5h9c2 0 3.5 1.6 3.5 3.5v5c0 2-1.6 3.5-3.5 3.5H15l-4.5 4v-4c-1.4-.3-2.5-1.6-2.5-3.1z' fill='%23fbf8f1'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+  :root {
+    --background: oklch(97.5% .012 85);
+    --foreground: oklch(24% .03 200);
+    --card: oklch(99.5% .006 85);
+    --primary: oklch(42% .08 190);
+    --primary-foreground: oklch(98% .01 85);
+    --secondary: oklch(93% .03 85);
+    --accent: oklch(72% .15 40);
+    --accent-foreground: oklch(20% .03 40);
+    --muted-foreground: oklch(50% .03 200);
+    --border: oklch(88% .02 85);
+    --display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { min-height:100vh; background:var(--background); color:var(--foreground); font-family:"DM Sans", ui-sans-serif, system-ui, sans-serif; line-height:1.5; }
+  h1, h2, .display { font-family:var(--display); }
+  header, main { max-width:64rem; margin:0 auto; padding-left:1.25rem; padding-right:1.25rem; }
+  header { display:flex; align-items:center; justify-content:space-between; padding-top:1.25rem; padding-bottom:1.25rem; }
+  main { padding-bottom:5rem; }
+  .brand { display:flex; align-items:center; gap:.5rem; font-size:1.25rem; font-weight:800; letter-spacing:-.025em; color:inherit; text-decoration:none; }
+  .brand svg { width:2rem; height:2rem; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; border-radius:.75rem; font-weight:500; font-size:.875rem; }
+  .brand:focus-visible { outline:2px solid var(--primary); outline-offset:2px; }
+  .btn-lg { padding:.75rem 2rem; background:var(--secondary); color:var(--muted-foreground); }
+  .hero { display:grid; align-items:center; gap:2.5rem; padding:3rem 0; }
+  .pill { display:inline-flex; margin-bottom:1rem; padding:.25rem .75rem; border-radius:999px; background:var(--secondary); font-size:.875rem; font-weight:500; }
+  h1 { font-size:3rem; font-weight:800; line-height:1.02; letter-spacing:-.025em; }
+  h1 span { color:var(--primary); }
+  .lead { margin-top:1.25rem; max-width:32rem; font-size:1.125rem; color:var(--muted-foreground); }
+  .actions { display:flex; flex-wrap:wrap; gap:.75rem; margin-top:2rem; }
+  .demo { border-radius:1.5rem; padding:1.75rem; background:var(--primary); color:var(--primary-foreground); box-shadow:0 20px 25px -5px rgb(0 0 0 / .1), 0 8px 10px -6px rgb(0 0 0 / .1); }
+  .who { display:flex; align-items:center; gap:.75rem; margin-bottom:1.5rem; }
+  .avatar { display:flex; align-items:center; justify-content:center; width:3rem; height:3rem; border-radius:999px; background:var(--accent); color:var(--accent-foreground); }
+  .who .display { font-size:1.125rem; font-weight:800; }
+  .who small { display:block; font-size:.875rem; opacity:.8; }
+  .chat { display:grid; gap:.75rem; font-size:.875rem; }
+  .chat p { border-radius:1.25rem; padding:.75rem; background:rgb(255 255 255 / .1); border-top-left-radius:.25rem; }
+  .chat p.me { margin-left:2rem; background:rgb(255 255 255 / .9); color:var(--foreground); border-radius:1.25rem; border-top-right-radius:.25rem; }
+  section + section { padding:2rem 0; }
+  .features { display:grid; gap:1.25rem; }
+  .feature { border:1px solid var(--border); border-radius:1.25rem; padding:1.5rem; background:var(--card); }
+  .feature svg { color:var(--accent); margin-bottom:.75rem; }
+  h2 { font-size:1.125rem; font-weight:800; }
+  .title { font-size:1.5rem; }
+  .feature p, .sub { margin-top:.25rem; color:var(--muted-foreground); }
+  .sub { margin-top:.5rem; }
+  .tags { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:1rem; list-style:none; }
+  .tags li { border:1px solid var(--border); border-radius:999px; padding:.5rem 1rem; background:var(--card); font-size:.875rem; }
+  .icon { width:1.5rem; height:1.5rem; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+  @media (min-width:48rem) {
+    .hero { grid-template-columns:1.2fr 1fr; }
+    .features { grid-template-columns:repeat(3, 1fr); }
+    h1 { font-size:3.75rem; }
+  }
+</style>
 </head>
 <body>
-  <p><a href="https://lavable-guia-de-uso.lovable.app/">Abrir o Fala Aí</a></p>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mic" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></symbol>
+    <symbol id="balao" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="brilho" viewBox="0 0 24 24"><path d="M9.9 15.5A2 2 0 0 0 8.5 14.1l-6.1-1.6a.5.5 0 0 1 0-1l6.1-1.6a2 2 0 0 0 1.4-1.4l1.6-6.1a.5.5 0 0 1 1 0l1.6 6.1a2 2 0 0 0 1.4 1.4l6.1 1.6a.5.5 0 0 1 0 1l-6.1 1.6a2 2 0 0 0-1.4 1.4l-1.6 6.1a.5.5 0 0 1-1 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></symbol>
+  </svg>
+
+  <header>
+    <a class="brand display" href="/">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="var(--primary)"/>
+        <path d="M8 11.5c0-2 1.6-3.5 3.5-3.5h9c2 0 3.5 1.6 3.5 3.5v5c0 2-1.6 3.5-3.5 3.5H15l-4.5 4v-4c-1.4-.3-2.5-1.6-2.5-3.1z" fill="var(--primary-foreground)"/>
+        <circle cx="13" cy="14" r="1.4" fill="var(--accent)"/><circle cx="16" cy="14" r="1.4" fill="var(--accent)"/><circle cx="19" cy="14" r="1.4" fill="var(--accent)"/>
+      </svg>Fala Aí
+    </a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="pill">Piloto gratuito · só para convidados</p>
+        <h1>Perca o medo de <span>falar inglês, italiano, francês ou esperanto</span>.</h1>
+        <p class="lead">Converse por voz com um assistente feito para brasileiros. Faça o nivelamento, siga seu módulo, do básico ao profissional, e receba explicações em português quando você trava.</p>
+        <div class="actions"><span class="btn btn-lg">Acesso em breve</span></div>
+      </div>
+      <div class="demo">
+        <div class="who">
+          <span class="avatar"><svg class="icon" aria-hidden="true"><use href="#mic"/></svg></span>
+          <div><p class="display">Lia</p><small>Exemplo de conversa</small></div>
+        </div>
+        <div class="chat">
+          <p>Hi! What do you want to eat today?</p>
+          <p class="me">I want… uma pizza, please.</p>
+          <p>Great! "I want a pizza, please." Which flavor do you like?</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature"><svg class="icon" aria-hidden="true"><use href="#mic"/></svg><h2>Conversa de verdade</h2><p>Fale e interrompa como numa conversa normal, sem digitar nada.</p></div>
+      <div class="feature"><svg class="icon" aria-hidden="true"><use href="#balao"/></svg><h2>Apoio em português</h2><p>Travou? O assistente explica rapidinho em português e volta ao idioma que você escolheu.</p></div>
+      <div class="feature"><svg class="icon" aria-hidden="true"><use href="#brilho"/></svg><h2>Resumo de cada aula</h2><p>Veja pontos fortes, correções e expressões úteis ao final.</p></div>
+    </section>
+
+    <section>
+      <h2 class="title">Quatro cursos, conversa de verdade</h2>
+      <p class="sub">Inglês, italiano, francês ou esperanto: escolha seu curso, a voz do assistente e pratique situações do dia a dia.</p>
+      <ul class="tags">
+        <li>Apresentação pessoal</li><li>No restaurante</li><li>Viagem</li><li>Trabalho</li><li>Gírias e palavrões</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="title">Nove módulos, do básico ao profissional</h2>
+      <p class="sub">Uma conversa de nivelamento indica por onde começar, e cada módulo termina com uma prova oral.</p>
+      <ol class="tags">
+        <li>Básico 1</li><li>Básico 2</li><li>Intermediário 1</li><li>Intermediário 2</li><li>Intermediário 3</li><li>Avançado 1</li><li>Avançado 2</li><li>Avançado 3</li><li>Profissional</li>
+      </ol>
+    </section>
+  </main>
 </body>
 </html>
